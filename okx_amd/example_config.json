@@ -1,0 +1,60 @@
+{
+  "spec_version": "example-v1",
+  "rule_version": "0.1.0",
+  "experiment": "public-example",
+  "segment": "LOCAL",
+  "calendar": {
+    "warmup_days": 2,
+    "execution_hours": 1,
+    "signal_hours": [
+      4
+    ]
+  },
+  "box": {
+    "windows": [
+      20,
+      24
+    ],
+    "low_quantile": 0.15,
+    "high_quantile": 0.85,
+    "inside_fraction": 0.8,
+    "atr_bars": 12,
+    "min_width_atr": 1.0,
+    "max_width_atr": 8,
+    "max_normalized_slope": 0.2,
+    "min_touches_per_side": 2,
+    "sweep_start_bars": 1
+  },
+  "sweep": {
+    "min_depth": 0.04,
+    "max_depth": 0.3,
+    "max_bars": 2,
+    "max_outside_closes": 1
+  },
+  "reclaim": {
+    "min_tail": 0.15,
+    "pivot_lookback": 40,
+    "pivot_neighbors": 2,
+    "min_net_rr": 1.5
+  },
+  "retest": {
+    "valid_bars": 4,
+    "half_band": 0.06,
+    "max_attempts": 1
+  },
+  "cost": {
+    "scenario": "illustrative",
+    "decimal_precision": 34,
+    "taker_slippage": 0.0007,
+    "taker_fee": 0.0007,
+    "target_fee": 0.0003,
+    "max_hold_bars": 6,
+    "funding_lookback_days": 7,
+    "funding_min_reserve_rate": 0.0002,
+    "funding_unknown_interval_hours": 8,
+    "target_fractions": [
+      0.6,
+      0.4
+    ]
+  }
+}
